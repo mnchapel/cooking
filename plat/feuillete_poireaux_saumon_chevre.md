@@ -6,7 +6,7 @@
 - 1/2 citron
 - 2 pâtes feuilletées
 - 20cl de crème liquide
-- 2 œufs
+- 2 oeufs
 - poivre
 
 ## Préparation
@@ -25,7 +25,7 @@ Couper le **saumon fumé** et le **chèvre** en morceaux.
 
 ### Etape 4
 
-Dans un saladier, mélanger la fondue de **poireaux**, le **saumon**, le **chèvre**, l’**œuf** et le **jus de citron**.
+Dans un saladier, mélanger la fondue de **poireaux**, le **saumon**, le **chèvre**, l’**oeuf** et le **jus de citron**.
 
 ### Etape 5
 
@@ -33,7 +33,7 @@ Répartir la préparation au centre de la **pâte feuilletée** en laissant de l
 
 ### Etape 6
 
-Badigeonner la tresse avec l’**œuf** battu.
+Badigeonner la tresse avec l’**oeuf** battu.
 
 ### Etape 7
 
