@@ -14,8 +14,10 @@
 - Poivre
 
 **Pour la purée :**
-- 900g de patates
-- Lait
+
+- 900 g de patates (poids net)
+- 27 cl de lait
+- 36 g de beurre
 - Muscade
 
 ## Préparation
