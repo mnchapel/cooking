@@ -9,9 +9,9 @@
 - 1kg de boeuf hâché
 - 2 cubes de bouillon de boeuf
 - 4 c.à.s d'olives noires dénoyautées
-- 1 c.à.c de cumin
-- 1 c.à.c d'origan séché
-- 1/4 de c.à.c de piment de Cayenne
+- 1.5 c.à.s de cumin
+- 1.5 c.à.s d'origan séché
+- 1 c.à.c de piment doux de Cayenne
 - Tabasco
 - Sel
 
